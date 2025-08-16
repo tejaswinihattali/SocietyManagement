@@ -99,7 +99,6 @@
         <a href="addnotice.jsp"><i class="fas fa-bullhorn"></i><span>Add Notice</span></a>
         <a href="viewcomplaints.jsp"><i class="fas fa-envelope-open-text"></i><span>View Complaints</span></a>
         <a href="viewpayment.jsp"><i class="fas fa-file-invoice-dollar"></i><span>View Payments</span></a>
-        <a href="picadd.jsp"><i class="fas fa-camera-retro"></i><span>Photo Gallery</span></a>
     </div>
     <!--sidebar end-->
 
